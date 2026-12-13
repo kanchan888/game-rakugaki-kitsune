@@ -7,5 +7,5 @@ const isPagesBuild = process.env.GITHUB_ACTIONS === 'true'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: isPagesBuild ? '/Game-rakugaki-kitsune/' : '/',
+  base: isPagesBuild ? '/game-rakugaki-kitsune/' : '/',
 })
